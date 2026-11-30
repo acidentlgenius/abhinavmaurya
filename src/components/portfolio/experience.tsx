@@ -11,7 +11,7 @@ export function Experience() {
           index="01"
           eyebrow="Experience"
           title="Production first, then the prototype."
-          lede="Qualtech Edge is the current seat: a team of five, on agents and document systems. TCS is where the production LLM, retrieval, and release work happened."
+          lede="Qualtech Edge is the current seat: AI Lead of a team of five, and architect of IRIS in production for banks and NBFCs. TCS is where the production LLM, retrieval, and release work happened."
         />
 
         <ol className="mt-12 space-y-6">

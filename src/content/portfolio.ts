@@ -40,11 +40,15 @@ export const roles: Role[] = [
     dates: "Mar 2026 – Present",
     current: true,
     summary:
-      "Leads a team of five AI engineers. The mandate is LLM agents, Document AI, and machine learning that has to run in production.",
+      "Qualtech Edge builds miFIN, lending software for banks and NBFCs in India. On top of it, the AI team ships document AI (IRIS), credit-rule checks (Damian), knowledge-base Q&A (Cherie), and text-to-SQL (Atlas). I lead 5 engineers and architected IRIS: in production with 3 BFSI clients (two insurers and a lending NBFC), ~10K loan applications a month, hours of manual review to a verdict in seconds.",
     bullets: [
-      "The team's scope is LLM agents, Document AI, and production machine learning.",
-      "Sets how an agent is scoped, how a document pipeline is evaluated, and what still has to be true once it is deployed.",
-      "Accountable for delivery in Noida, from the problem the team accepts through operation.",
+      "A skill-based ReAct agent (Azure OpenAI, Gemini vision, Azure Document Intelligence) extracts validated data from 16 Indian KYC and financial document types, with dedicated bank-statement parsers for SBI, HDFC, Axis, Kotak, and PNB.",
+      "Multi-tenant verification engine isolates each client with Postgres row-level security, shadow-compares rule changes against the legacy engine, and tracks LLM cost per run. Cross-document fraud checks reconcile facts across a loan's files, and a 3-vote self-consistency step stopped classifications from flipping between runs.",
+      "Replaced spreadsheet OCR with a sandboxed DuckDB SQL tool the agent queries directly. On large sheets, prompt tokens fell by up to 81% (12.1k to 2.3k) and sessions ran 40× faster (2.9 to 114 per second). It passed a 43-file stress corpus and refused all 22 dangerous queries.",
+      "Self-hosted Bonsai 9B, 2-bit quantized, is in production behind FastAPI for short KYC documents, matching GPT-4o mini extraction accuracy with the data kept on Qualtech's own infrastructure.",
+      "Load-tested the platform with 122K+ requests. Lightweight endpoints held 730 req/s at 120 ms p95 with zero server errors. Observability is Prometheus, Grafana, and Langfuse, with traces from the API through to the workers.",
+      "Built a multi-agent Responsible AI orchestrator. Answers come back with checkable citations or an explicit not-found, behind per-agent tool allow-lists and a human-review hold on financial figures.",
+      "Video-KYC liveness (SyncNet, ECAPA-TDNN) runs on GPU workers and checks that the person on camera is the one speaking. Speech-separation preprocessing was cutting SyncNet confidence by up to half (4.74 to 2.39 on the same clip). The fix is in production.",
     ],
   },
   {
@@ -171,7 +175,7 @@ export const otherProjects: Project[] = [
       "PostgreSQL for the normalized records, Milvus for disease metadata, and Google Cloud App Engine for the deploy.",
     ],
     stack: ["Python", "FastAPI", "Gemini", "PostgreSQL", "Milvus", "Google Cloud"],
-    links: [{ label: "Live", href: "https://live-health-plus-frontend.vercel.app/" }],
+    links: [{ label: "Live", href: "https://outbreaknow.org/" }],
   },
   {
     name: "Code Smart",

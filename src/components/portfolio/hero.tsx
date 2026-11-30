@@ -31,10 +31,9 @@ export function Hero() {
           AI Lead building LLM agents and Document AI in production.
         </p>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-stone-600 sm:text-lg dark:text-stone-400">
-          I lead five AI engineers at Qualtech Edge. The work is agents, document intelligence,
-          and machine learning that stays up after the demo. Before that, machine learning
-          engineer at TCS from 2022 to 2026. About 4.5 years in the field. Based in India, open
-          to remote.
+          I lead five AI engineers at Qualtech Edge and architected IRIS, document AI in
+          production for Indian lenders and insurers. Before that, machine learning engineer at
+          TCS from 2022 to 2026. About 4.5 years in the field. Based in India, open to remote.
         </p>
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">

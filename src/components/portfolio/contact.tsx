@@ -11,7 +11,7 @@ export function Contact() {
             05 · Contact
           </p>
           <h2 id="contact-title" className="mt-3 max-w-2xl text-3xl font-semibold tracking-tight sm:text-5xl">
-            Open to roles. Notice ends {site.noticeEnds}.
+            Open to roles.
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-stone-300 sm:text-lg dark:text-stone-700">
             Actively looking. India-based, open to remote. The fit is production LLM agents,

@@ -3,7 +3,7 @@ export const site = {
   name: "Abhinav Maurya",
   title: "Abhinav Maurya | AI Lead, LLM Agents & Document AI",
   description:
-    "AI Lead in Noida building LLM agents and Document AI in production. About 4.5 years in machine learning. Open to remote roles; notice ends 30 December 2026.",
+    "AI Lead in Noida building LLM agents and Document AI in production. About 4.5 years in machine learning. Open to remote roles.",
   email: "abhinavmaurya747@gmail.com",
   phoneDisplay: "+91 82991 42953",
   phoneTel: "+918299142953",
@@ -11,7 +11,6 @@ export const site = {
   linkedin: "https://linkedin.com/in/acidentlgenius",
   github: "https://github.com/acidentlgenius",
   orcid: "https://orcid.org/0000-0001-5898-4928",
-  noticeEnds: "30 December 2026",
 } as const;
 
 export const nav = [
@@ -205,15 +204,6 @@ export const otherProjects: Project[] = [
       },
     ],
   },
-  {
-    name: "DealerADO",
-    kind: "Open source",
-    summary:
-      "A B2B console for car dealers: API access through a credit wallet, with an admin side for users, services, and transactions.",
-    points: ["Next.js on the front, Django REST on the back, PostgreSQL for the ledger and history."],
-    stack: ["Next.js", "Django", "PostgreSQL"],
-    links: [{ label: "Code", href: "https://github.com/acidentlgenius/DealerADO" }],
-  },
 ];
 
 export type SkillGroup = {
@@ -293,7 +283,6 @@ export const skillGroups: SkillGroup[] = [
       "Next.js",
       "React",
       "Prisma",
-      "Django REST",
     ],
   },
 ];

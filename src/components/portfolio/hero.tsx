@@ -18,7 +18,7 @@ export function Hero() {
           className="inline-flex items-center gap-2 rounded-full border border-amber-700/30 bg-amber-100 px-3 py-1 text-sm font-medium text-amber-950 hover:bg-amber-200/80 dark:border-amber-300/30 dark:bg-amber-300/10 dark:text-amber-100 dark:hover:bg-amber-300/20"
         >
           <span className="size-1.5 rounded-full bg-amber-700 dark:bg-amber-300" aria-hidden />
-          Open to roles · Notice ends {site.noticeEnds}
+          Open to roles
         </a>
 
         <p className="mt-8 font-mono text-xs uppercase tracking-[0.18em] text-stone-500 dark:text-stone-400">

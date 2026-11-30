@@ -20,7 +20,7 @@ export default function OpenGraphImage() {
         }}
       >
         <div style={{ display: "flex", fontSize: 24, color: "#e4b15a", letterSpacing: 1 }}>
-          Open to remote roles · Notice ends 30 Dec 2026
+          Open to roles
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 76, fontWeight: 700, letterSpacing: -1.5 }}>Abhinav Maurya</div>
